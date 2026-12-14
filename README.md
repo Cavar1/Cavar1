@@ -1,5 +1,7 @@
 ## In MY future coding life, I will bring much code,<del> errors,</del> videos, songs (maybe?) & so on, if you’re looking forward to, vote for me pls😄
 
+<img src="https://raw.githubusercontent.com/Cavar1/photos/refs/heads/main/myaction/contribution-heatmap.svg" />
+
 <!--
 **Cavar1/Cavar1** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
